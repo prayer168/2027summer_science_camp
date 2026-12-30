@@ -14,7 +14,7 @@ function render(){
  $('#budget').hidden=state.school!==0;
  $('#hukou-budget').hidden=state.school!==1;
  const downloads = document.querySelectorAll('.topline a');
- const files = state.school===0 ? [['jinhu-materials-30-students.pdf','錦湖材料 PDF'],['jinhu-materials-budget.xlsx','錦湖材料 Excel']] : [['hukou-camp.pdf','湖口課表與材料 PDF'],['hukou-camp.xlsx','湖口材料 Excel']];
+ const files = state.school===0 ? [['jinhu-materials-30-students.pdf','錦湖材料 PDF'],['jinhu-materials-budget.xlsx','錦湖材料 Excel']] : [['hukou-camp.pdf','口湖課表與材料 PDF'],['hukou-camp.xlsx','口湖材料 Excel']];
  downloads.forEach((link,i)=>{link.href=files[i][0];link.textContent=files[i][1]});
 }
 $('#school').innerHTML=schools.map((s,i)=>`<option value="${i}">${esc(s.school)}</option>`).join('');

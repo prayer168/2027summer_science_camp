@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile, ZIP_DEFLATED
 
 repo = Path(__file__).resolve().parent
-destination = Path("G:/我的雲端硬碟/2027暑假自然夏令營網站（錦湖與湖口）")
+destination = Path("G:/我的雲端硬碟/2027暑假自然夏令營網站（錦湖與口湖）")
 if not destination.is_dir():
     raise SystemExit("請先掛載 Google Drive 並確認網站資料夾位置。")
 
